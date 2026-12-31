@@ -1,0 +1,98 @@
+name: Build Rules
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "rules/**"
+      - ".github/workflows/build.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "rules/**"
+      - ".github/workflows/build.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-rules-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  RULEC_VERSION: v0.1.0
+  SING_BOX_VERSION: v1.14.12
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Go
+        uses: actions/setup-go@v7
+        with:
+          go-version: stable
+
+      - name: Install rulec
+        run: |
+          set -euo pipefail
+          go install "github.com/draviken/Rule-converter/cmd/rulec@${RULEC_VERSION}"
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+
+      - name: Lint rules
+        run: rulec lint -in ./rules
+
+  build:
+    needs: lint
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Go
+        uses: actions/setup-go@v7
+        with:
+          go-version: stable
+
+      - name: Install rulec
+        run: |
+          set -euo pipefail
+          go install "github.com/draviken/Rule-converter/cmd/rulec@${RULEC_VERSION}"
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+
+      - name: Install sing-box (prebuilt)
+        run: |
+          set -euo pipefail
+          version="${SING_BOX_VERSION#v}"
+          url="https://github.com/SagerNet/sing-box/releases/download/${SING_BOX_VERSION}/sing-box-${version}-linux-amd64.tar.gz"
+          curl -fsSL "$url" -o /tmp/sing-box.tar.gz
+          mkdir -p /tmp/sing-box
+          tar -xzf /tmp/sing-box.tar.gz -C /tmp/sing-box
+          sudo install -m 0755 /tmp/sing-box/sing-box-${version}-linux-amd64/sing-box /usr/local/bin/sing-box
+          sing-box version
+
+      - name: Build rules
+        run: rulec build -in ./rules -out ./dist -compile-srs -summary-md "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v7
+        with:
+          name: rules
+          path: dist/
+          if-no-files-found: error
+
+      - name: Publish to release branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: release
+          force_orphan: true
