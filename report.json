@@ -1,0 +1,4730 @@
+{
+  "version": "0.1.0",
+  "targets": [
+    "sing-box",
+    "surge",
+    "shadowrocket"
+  ],
+  "strict": false,
+  "compile_srs": true,
+  "total_input": 5300,
+  "total_output": 5300,
+  "pruned_domains": 0,
+  "collapsed_ips": 0,
+  "total_artifacts": 406,
+  "total_bytes": 1086284,
+  "error_count": 0,
+  "warning_count": 0,
+  "rulesets": [
+    {
+      "name": "Anthropic",
+      "rel_out_dir": "Anthropic",
+      "source_file": "Anthropic/Anthropic.list",
+      "input_counts": {
+        "domain_exact": 1,
+        "domain_suffix": 18,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 19
+      },
+      "output_counts": {
+        "domain_exact": 1,
+        "domain_suffix": 18,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 19
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Anthropic/Anthropic.domainset",
+            "bytes": 308,
+            "sha256": "2efe36d8201ff99ad44252e9df0eeb5a5804f208f4865e1ef549a6ba9e06a79b"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Anthropic/Anthropic.list",
+            "bytes": 549,
+            "sha256": "f4894c9047dc06bc6ed233d4816d673e64fb819d372c7f0f50ae28ea2f673802"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Anthropic/Anthropic.json",
+            "bytes": 606,
+            "sha256": "648813e8cbf42e5f06a8075128206d17ba687d3cbdf330dd9d61ff4e36ac9b99"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Anthropic/Anthropic.srs",
+            "bytes": 272,
+            "sha256": "38c418a09ab9e17187a9e71a9e0fc6af060131ee5704d7d05ccd8426cc78ab09"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Anthropic/Anthropic.domainset",
+            "bytes": 308,
+            "sha256": "2efe36d8201ff99ad44252e9df0eeb5a5804f208f4865e1ef549a6ba9e06a79b"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Anthropic/Anthropic.list",
+            "bytes": 549,
+            "sha256": "f4894c9047dc06bc6ed233d4816d673e64fb819d372c7f0f50ae28ea2f673802"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Apple",
+      "rel_out_dir": "Apple",
+      "source_file": "Apple/Apple.list",
+      "input_counts": {
+        "domain_exact": 9,
+        "domain_suffix": 1548,
+        "domain_keyword": 2,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 10,
+        "ipv6_cidr": 0,
+        "total": 1569
+      },
+      "output_counts": {
+        "domain_exact": 9,
+        "domain_suffix": 1548,
+        "domain_keyword": 2,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 10,
+        "ipv6_cidr": 0,
+        "total": 1569
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/Apple/Apple.domain.domainset",
+            "bytes": 29306,
+            "sha256": "430b682782388c350e88073224dc216f73f2d5aa0d3cf860f7ebb57e074cdf7f"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Apple/Apple.list",
+            "bytes": 49888,
+            "sha256": "587bbc3c8ce8dc1e2b9cbdd8900ba884d07fd024bd43b9ba9eca1b863c6c7394"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/Apple/Apple.non-domain.list",
+            "bytes": 395,
+            "sha256": "b2bf1f3446bc40688ea43bb87047de2b8a6653ac7e66f34659836507738acac2"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "shadowrocket/Apple/Apple.non-domain.resolve.list",
+            "bytes": 285,
+            "sha256": "49be5813e75c003e8a554dd2e13c9348ce24aad74feac41f9db6242b76af0502"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "resolve",
+            "format": "list",
+            "path": "shadowrocket/Apple/Apple.resolve.list",
+            "bytes": 49778,
+            "sha256": "af89a391aebbd2e716b1283a9faba5fabaf8f62abb63a60b03027d1128d17bc1"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "json",
+            "path": "sing-box/Apple/Apple.domain.json",
+            "bytes": 45070,
+            "sha256": "5eccb4e44a13b9760b6e918c8f6338572dcf50f18c76c3b525a87ab49cd3c9e3"
+          },
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "srs",
+            "path": "sing-box/Apple/Apple.domain.srs",
+            "bytes": 14224,
+            "sha256": "27f78945818b4d83c8259c07a7336041ac747cb0f526c5ad33a16125552fea30"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "json",
+            "path": "sing-box/Apple/Apple.ip.json",
+            "bytes": 338,
+            "sha256": "384fd624abda7bcc6866717210dddf9ec79d0a011742caef2765829e19f3a2d7"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "srs",
+            "path": "sing-box/Apple/Apple.ip.srs",
+            "bytes": 111,
+            "sha256": "c17fd0d052285c9d1222afd82a861e3fb930bd77d795e718f981d74e9b0b7df7"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Apple/Apple.json",
+            "bytes": 45372,
+            "sha256": "0b6d870277cd1bdd3731986b2767bce34023b7d5f6b1e1e3951b85d5ca0931b1"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Apple/Apple.srs",
+            "bytes": 14348,
+            "sha256": "23b06a9d661bef0162c1bd86867da7b1cf655d314cb18fff698014e27f09a217"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/Apple/Apple.domain.domainset",
+            "bytes": 29306,
+            "sha256": "430b682782388c350e88073224dc216f73f2d5aa0d3cf860f7ebb57e074cdf7f"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Apple/Apple.list",
+            "bytes": 49888,
+            "sha256": "587bbc3c8ce8dc1e2b9cbdd8900ba884d07fd024bd43b9ba9eca1b863c6c7394"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/Apple/Apple.non-domain.list",
+            "bytes": 395,
+            "sha256": "b2bf1f3446bc40688ea43bb87047de2b8a6653ac7e66f34659836507738acac2"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "surge/Apple/Apple.non-domain.resolve.list",
+            "bytes": 285,
+            "sha256": "49be5813e75c003e8a554dd2e13c9348ce24aad74feac41f9db6242b76af0502"
+          },
+          {
+            "client": "surge",
+            "variant": "resolve",
+            "format": "list",
+            "path": "surge/Apple/Apple.resolve.list",
+            "bytes": 49778,
+            "sha256": "af89a391aebbd2e716b1283a9faba5fabaf8f62abb63a60b03027d1128d17bc1"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Bing",
+      "rel_out_dir": "Bing",
+      "source_file": "Bing/Bing.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 9,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 9
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 9,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 9
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Bing/Bing.domainset",
+            "bytes": 145,
+            "sha256": "ee6fe62078e8085ac741a8bcf340e316b309cf82dda989d09370ea0c420319b0"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Bing/Bing.list",
+            "bytes": 262,
+            "sha256": "0b52e12f01d38cc048e5923480852044879545d48df0fef23a92f6e15db51e17"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Bing/Bing.json",
+            "bytes": 316,
+            "sha256": "984d44179d39bdade9179ef3174b18feb5af3bb0004cf5808c512843afcfaa5b"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Bing/Bing.srs",
+            "bytes": 157,
+            "sha256": "e0c1e8dd95a28e7e18b61540e9c6e0799f2ad5e4f90d248b604dc9da05d96cfc"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Bing/Bing.domainset",
+            "bytes": 145,
+            "sha256": "ee6fe62078e8085ac741a8bcf340e316b309cf82dda989d09370ea0c420319b0"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Bing/Bing.list",
+            "bytes": 262,
+            "sha256": "0b52e12f01d38cc048e5923480852044879545d48df0fef23a92f6e15db51e17"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Cloudflare",
+      "rel_out_dir": "Cloudflare",
+      "source_file": "Cloudflare/Cloudflare.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 51,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 15,
+        "ipv6_cidr": 7,
+        "total": 73
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 51,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 15,
+        "ipv6_cidr": 7,
+        "total": 73
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/Cloudflare/Cloudflare.domain.domainset",
+            "bytes": 909,
+            "sha256": "12e9bbeb9db0b8352283352b972007f21eb65be91ed94439765b89dfa2ef0579"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Cloudflare/Cloudflare.list",
+            "bytes": 2333,
+            "sha256": "29665e6697590c99573fe06290da3709dbe3404c723e9f16308f1b54026e098f"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/Cloudflare/Cloudflare.non-domain.list",
+            "bytes": 761,
+            "sha256": "6dd81631ce74bc1e28636fcaf50815d9cde902093caf9b240c3f496b8450410f"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "shadowrocket/Cloudflare/Cloudflare.non-domain.resolve.list",
+            "bytes": 519,
+            "sha256": "790e2b08e143d56dcbba7c57f5e27efd2d3d11062cd10e5025341776f5ef6208"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "resolve",
+            "format": "list",
+            "path": "shadowrocket/Cloudflare/Cloudflare.resolve.list",
+            "bytes": 2091,
+            "sha256": "ed407681bcc27febdb14d1ab26c179be06682cf174c8d4e1b497e27c1184f549"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "json",
+            "path": "sing-box/Cloudflare/Cloudflare.domain.json",
+            "bytes": 1500,
+            "sha256": "a1a35c2b1c650b74d10da4bec7e9cedd69d50cb4cbb783af0df44856dfa05337"
+          },
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "srs",
+            "path": "sing-box/Cloudflare/Cloudflare.domain.srs",
+            "bytes": 593,
+            "sha256": "136301a139a42b0fc3980baef80c2c533230234c9cb62c8081af603954da8061"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "json",
+            "path": "sing-box/Cloudflare/Cloudflare.ip.json",
+            "bytes": 653,
+            "sha256": "66c9a40db2caf42a8ba587fb75654d8e14bb2c4e158faacd7dabafd5b348ea6f"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "srs",
+            "path": "sing-box/Cloudflare/Cloudflare.ip.srs",
+            "bytes": 221,
+            "sha256": "5a676813598abfaac6167a5560d9798726cae1a080d4d1e9e0bb5426b2aedfcb"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Cloudflare/Cloudflare.json",
+            "bytes": 2117,
+            "sha256": "ec78900abfca99d722efb96ffa267ea125a631820d423ad4834223ba340a692e"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Cloudflare/Cloudflare.srs",
+            "bytes": 820,
+            "sha256": "9dcfda20a45b6d46de185c9e79a1a4132381b64ce694ea4a439486f3facbf68a"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/Cloudflare/Cloudflare.domain.domainset",
+            "bytes": 909,
+            "sha256": "12e9bbeb9db0b8352283352b972007f21eb65be91ed94439765b89dfa2ef0579"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Cloudflare/Cloudflare.list",
+            "bytes": 2333,
+            "sha256": "29665e6697590c99573fe06290da3709dbe3404c723e9f16308f1b54026e098f"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/Cloudflare/Cloudflare.non-domain.list",
+            "bytes": 761,
+            "sha256": "6dd81631ce74bc1e28636fcaf50815d9cde902093caf9b240c3f496b8450410f"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "surge/Cloudflare/Cloudflare.non-domain.resolve.list",
+            "bytes": 519,
+            "sha256": "790e2b08e143d56dcbba7c57f5e27efd2d3d11062cd10e5025341776f5ef6208"
+          },
+          {
+            "client": "surge",
+            "variant": "resolve",
+            "format": "list",
+            "path": "surge/Cloudflare/Cloudflare.resolve.list",
+            "bytes": 2091,
+            "sha256": "ed407681bcc27febdb14d1ab26c179be06682cf174c8d4e1b497e27c1184f549"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Developer",
+      "rel_out_dir": "Developer",
+      "source_file": "Developer/Developer.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 68,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 68
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 68,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 68
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Developer/Developer.domainset",
+            "bytes": 1231,
+            "sha256": "66d56b6dcc5bb2a88cc8cad7d2b2461eec72a45ec60d18ae265c4c23ec93c187"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Developer/Developer.list",
+            "bytes": 2115,
+            "sha256": "73ecbe26f843a86515d791c308ad6ddfe3829e47c32fd08f341ba12221ed6eb8"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Developer/Developer.json",
+            "bytes": 1992,
+            "sha256": "1f4c8c316780f0d66926b49e3b2c3de4bd86f20326fea2a90bba8fd9e54afca3"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Developer/Developer.srs",
+            "bytes": 788,
+            "sha256": "9a48423c1fc9b58e510f80ace1385c4f5b9370677a1634b7cf6a1163c2a40e63"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Developer/Developer.domainset",
+            "bytes": 1231,
+            "sha256": "66d56b6dcc5bb2a88cc8cad7d2b2461eec72a45ec60d18ae265c4c23ec93c187"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Developer/Developer.list",
+            "bytes": 2115,
+            "sha256": "73ecbe26f843a86515d791c308ad6ddfe3829e47c32fd08f341ba12221ed6eb8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Discord",
+      "rel_out_dir": "Discord",
+      "source_file": "Discord/Discord.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 29,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 29
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 29,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 29
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Discord/Discord.domainset",
+            "bytes": 541,
+            "sha256": "aef77682e3395c113a84b250a47e1937668bf9e04659ff41ef2a762e78eaff9a"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Discord/Discord.list",
+            "bytes": 918,
+            "sha256": "706943aeceae3cd4b5054de90f4323014c1fcb85af64308d8e492d764f912893"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Discord/Discord.json",
+            "bytes": 912,
+            "sha256": "21bf6ad3cdb8517f16dbf53fc51accb1d823082c9206d31e783970d3507bb100"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Discord/Discord.srs",
+            "bytes": 426,
+            "sha256": "5f09ff1dc6cedc2fa141f71ce97d8c444dcef39b46bb1ea7e2a2e1389982a481"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Discord/Discord.domainset",
+            "bytes": 541,
+            "sha256": "aef77682e3395c113a84b250a47e1937668bf9e04659ff41ef2a762e78eaff9a"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Discord/Discord.list",
+            "bytes": 918,
+            "sha256": "706943aeceae3cd4b5054de90f4323014c1fcb85af64308d8e492d764f912893"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Docker",
+      "rel_out_dir": "Docker",
+      "source_file": "Docker/Docker.list",
+      "input_counts": {
+        "domain_exact": 4,
+        "domain_suffix": 5,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 9
+      },
+      "output_counts": {
+        "domain_exact": 4,
+        "domain_suffix": 5,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 9
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Docker/Docker.domainset",
+            "bytes": 240,
+            "sha256": "0f1a205c96a7534ed8b6c559ec163a1f85ccbe7a9d9b9719b86f6f600366452c"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Docker/Docker.list",
+            "bytes": 333,
+            "sha256": "b2a7a4c4e7ece5b5c29c332923faeaa13d416a196dbe2cdf52dd93f08527ba54"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Docker/Docker.json",
+            "bytes": 441,
+            "sha256": "3d3609c48f2483d30953db5cfb131e2496933121c4f029fbc70d849932a9456c"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Docker/Docker.srs",
+            "bytes": 235,
+            "sha256": "3ad0bc60846ce16cbc96123dc87c36bb0d341e1fa3169d5f8c4043fac9774ff0"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Docker/Docker.domainset",
+            "bytes": 240,
+            "sha256": "0f1a205c96a7534ed8b6c559ec163a1f85ccbe7a9d9b9719b86f6f600366452c"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Docker/Docker.list",
+            "bytes": 333,
+            "sha256": "b2a7a4c4e7ece5b5c29c332923faeaa13d416a196dbe2cdf52dd93f08527ba54"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Dropbox",
+      "rel_out_dir": "Dropbox",
+      "source_file": "Dropbox/Dropbox.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 17,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 17
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 17,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 17
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Dropbox/Dropbox.domainset",
+            "bytes": 320,
+            "sha256": "af0eac1363829db1a09abd05d5dea5eae77df67c2791be1c89606c3b506fc9e4"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Dropbox/Dropbox.list",
+            "bytes": 541,
+            "sha256": "7091cf446e61dffa408ec8d174192bc1490d89623dca1148666c30aa7414d127"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Dropbox/Dropbox.json",
+            "bytes": 571,
+            "sha256": "9d68942e65de94b8fe3ae545c27e7978eacd7913391dbb71ba87c79c8a419c91"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Dropbox/Dropbox.srs",
+            "bytes": 269,
+            "sha256": "076f8f0363d3c4db3fe8d6208d3d0f8a6baf30a3b315faeadefda23e4857587c"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Dropbox/Dropbox.domainset",
+            "bytes": 320,
+            "sha256": "af0eac1363829db1a09abd05d5dea5eae77df67c2791be1c89606c3b506fc9e4"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Dropbox/Dropbox.list",
+            "bytes": 541,
+            "sha256": "7091cf446e61dffa408ec8d174192bc1490d89623dca1148666c30aa7414d127"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Epic",
+      "rel_out_dir": "Epic",
+      "source_file": "Epic/Epic.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 14,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 14
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 14,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 14
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Epic/Epic.domainset",
+            "bytes": 223,
+            "sha256": "73ae09df106e60d1b34b463de7607cdbc69caec469b28d19cd79e8c28d9a8f7f"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Epic/Epic.list",
+            "bytes": 405,
+            "sha256": "8336462efea06537d2fab70d77d83d7cc51f61f4f36c58144a54892d613e8e6b"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Epic/Epic.json",
+            "bytes": 444,
+            "sha256": "5106f6f5274035e706d5f99ee18a1f96044b0d7bc20cd1631a3c14f24134a410"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Epic/Epic.srs",
+            "bytes": 203,
+            "sha256": "7f64ec09880376cb8b43d3465cd8bd5a61417c4f9842c034f7db6d77cb511f19"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Epic/Epic.domainset",
+            "bytes": 223,
+            "sha256": "73ae09df106e60d1b34b463de7607cdbc69caec469b28d19cd79e8c28d9a8f7f"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Epic/Epic.list",
+            "bytes": 405,
+            "sha256": "8336462efea06537d2fab70d77d83d7cc51f61f4f36c58144a54892d613e8e6b"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Facebook",
+      "rel_out_dir": "Facebook",
+      "source_file": "Facebook/Facebook.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 548,
+        "domain_keyword": 2,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 23,
+        "ipv6_cidr": 0,
+        "total": 573
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 548,
+        "domain_keyword": 2,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 23,
+        "ipv6_cidr": 0,
+        "total": 573
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/Facebook/Facebook.domain.domainset",
+            "bytes": 9263,
+            "sha256": "8e4b929603382e6775f3cf509fcac71151457691e11708c64aed0b513c9be4f0"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Facebook/Facebook.list",
+            "bytes": 17258,
+            "sha256": "7e542aea76e9be34ae7dc9cb79333d0f9b421713d1144019861ab81e471e896a"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/Facebook/Facebook.non-domain.list",
+            "bytes": 871,
+            "sha256": "72eb4a169f7817f22c0a10335160787e26b0c1cb1a397513e9393e76fce379f6"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "shadowrocket/Facebook/Facebook.non-domain.resolve.list",
+            "bytes": 618,
+            "sha256": "322852b7d30738b8c1e699f909f619391edce53785fe785646cf348ec4b7fed0"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "resolve",
+            "format": "list",
+            "path": "shadowrocket/Facebook/Facebook.resolve.list",
+            "bytes": 17005,
+            "sha256": "016fc86eb29d74ada938981f71ff5fd84ffe3bfc9eb1adafd423f976907700d4"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "json",
+            "path": "sing-box/Facebook/Facebook.domain.json",
+            "bytes": 14895,
+            "sha256": "f8057ba47f7c26aba4e02d625e55889941ed20deab3146e1efbf2004e9a11877"
+          },
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "srs",
+            "path": "sing-box/Facebook/Facebook.domain.srs",
+            "bytes": 4302,
+            "sha256": "a3accaf4308bf05cc503c4faef52dffced70bf499fe22c55467f122af25118bf"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "json",
+            "path": "sing-box/Facebook/Facebook.ip.json",
+            "bytes": 717,
+            "sha256": "10f33dd404d81fc486dd2be1156edf74b69bca8415aba2a2f7505c189c6ba705"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "srs",
+            "path": "sing-box/Facebook/Facebook.ip.srs",
+            "bytes": 174,
+            "sha256": "4f0d2474086ec91223793a811caa863e12f0828b38ba4ba06f4ecad7042b50aa"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Facebook/Facebook.json",
+            "bytes": 15576,
+            "sha256": "8a0aaf343addabbdba1b0574524ce18e7c5e44291ee35424533e6099f6eb8480"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Facebook/Facebook.srs",
+            "bytes": 4490,
+            "sha256": "7a89d71cdfb8871d8e4c3daddbc9da503ec6346275c16ee9f620d8d4c0233da3"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/Facebook/Facebook.domain.domainset",
+            "bytes": 9263,
+            "sha256": "8e4b929603382e6775f3cf509fcac71151457691e11708c64aed0b513c9be4f0"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Facebook/Facebook.list",
+            "bytes": 17258,
+            "sha256": "7e542aea76e9be34ae7dc9cb79333d0f9b421713d1144019861ab81e471e896a"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/Facebook/Facebook.non-domain.list",
+            "bytes": 871,
+            "sha256": "72eb4a169f7817f22c0a10335160787e26b0c1cb1a397513e9393e76fce379f6"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "surge/Facebook/Facebook.non-domain.resolve.list",
+            "bytes": 618,
+            "sha256": "322852b7d30738b8c1e699f909f619391edce53785fe785646cf348ec4b7fed0"
+          },
+          {
+            "client": "surge",
+            "variant": "resolve",
+            "format": "list",
+            "path": "surge/Facebook/Facebook.resolve.list",
+            "bytes": 17005,
+            "sha256": "016fc86eb29d74ada938981f71ff5fd84ffe3bfc9eb1adafd423f976907700d4"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Gemini",
+      "rel_out_dir": "Gemini",
+      "source_file": "Gemini/Gemini.list",
+      "input_counts": {
+        "domain_exact": 30,
+        "domain_suffix": 36,
+        "domain_keyword": 2,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 68
+      },
+      "output_counts": {
+        "domain_exact": 30,
+        "domain_suffix": 36,
+        "domain_keyword": 2,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 68
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/Gemini/Gemini.domain.domainset",
+            "bytes": 1645,
+            "sha256": "fffc9255676fb84409ed4a46da33a8d6cf69dcc02c82f7a879f7d2a043e83f55"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Gemini/Gemini.list",
+            "bytes": 2390,
+            "sha256": "3664ef8636ff017fb8a74e224f202639fdca21e47d056de2e5d2cc02b778b118"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/Gemini/Gemini.non-domain.list",
+            "bytes": 67,
+            "sha256": "c9276a80bd02d97e14e182bc2c9800ea39b435800b22b68132162158f0305fdb"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Gemini/Gemini.json",
+            "bytes": 2535,
+            "sha256": "ce5b97d55825031a5ff96e1b192f135c1f1e29f309adf6778578f3f24a6e9ef0"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Gemini/Gemini.srs",
+            "bytes": 740,
+            "sha256": "f65441fefc3a6891d484433b58c118d371228f6e10aca093bcc9e3dd5a012b2f"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/Gemini/Gemini.domain.domainset",
+            "bytes": 1645,
+            "sha256": "fffc9255676fb84409ed4a46da33a8d6cf69dcc02c82f7a879f7d2a043e83f55"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Gemini/Gemini.list",
+            "bytes": 2390,
+            "sha256": "3664ef8636ff017fb8a74e224f202639fdca21e47d056de2e5d2cc02b778b118"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/Gemini/Gemini.non-domain.list",
+            "bytes": 67,
+            "sha256": "c9276a80bd02d97e14e182bc2c9800ea39b435800b22b68132162158f0305fdb"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GitHub",
+      "rel_out_dir": "GitHub",
+      "source_file": "GitHub/GitHub.list",
+      "input_counts": {
+        "domain_exact": 2,
+        "domain_suffix": 30,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 33
+      },
+      "output_counts": {
+        "domain_exact": 2,
+        "domain_suffix": 30,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 33
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/GitHub/GitHub.domain.domainset",
+            "bytes": 585,
+            "sha256": "546c8087694728a5b67a54690dc12982f0240d917a59917a225723c5cdc0c78b"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/GitHub/GitHub.list",
+            "bytes": 1011,
+            "sha256": "0ae3ae2a7eb85be5aaa87b5982290bf4c4daa9e19de3f2c58791964821e486df"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/GitHub/GitHub.non-domain.list",
+            "bytes": 22,
+            "sha256": "971c41ebfa6dd386f3a18e39b6e86607fa82a88d434fb4d58e5dc8cf973befa7"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/GitHub/GitHub.json",
+            "bytes": 1066,
+            "sha256": "fb8d584d0f3c7687132bc91920a61f425516fb95f69adf2e3c409cef1de743e5"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/GitHub/GitHub.srs",
+            "bytes": 459,
+            "sha256": "26096809baf410415537bb6f5402758b3ca4e54748d41e2f81c1a0e096abd506"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/GitHub/GitHub.domain.domainset",
+            "bytes": 585,
+            "sha256": "546c8087694728a5b67a54690dc12982f0240d917a59917a225723c5cdc0c78b"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/GitHub/GitHub.list",
+            "bytes": 1011,
+            "sha256": "0ae3ae2a7eb85be5aaa87b5982290bf4c4daa9e19de3f2c58791964821e486df"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/GitHub/GitHub.non-domain.list",
+            "bytes": 22,
+            "sha256": "971c41ebfa6dd386f3a18e39b6e86607fa82a88d434fb4d58e5dc8cf973befa7"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Google",
+      "rel_out_dir": "Google",
+      "source_file": "Google/Google.list",
+      "input_counts": {
+        "domain_exact": 1,
+        "domain_suffix": 689,
+        "domain_keyword": 4,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 4,
+        "ipv6_cidr": 1,
+        "total": 699
+      },
+      "output_counts": {
+        "domain_exact": 1,
+        "domain_suffix": 689,
+        "domain_keyword": 4,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 4,
+        "ipv6_cidr": 1,
+        "total": 699
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/Google/Google.domain.domainset",
+            "bytes": 10314,
+            "sha256": "d09fe365f7bb2e96967b9682c13b4035d5665f0d4f12ff1bdcf65bfd489212ed"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Google/Google.list",
+            "bytes": 19546,
+            "sha256": "6c3151eb2e4436c11144e94818eda785ab2e34db60a550bd6263b930a1c3c7f9"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/Google/Google.non-domain.list",
+            "bytes": 268,
+            "sha256": "ba6d98c87cc0e54f1c0b5723e48faf737b45e6df03a098e405efb5b0ae4dd582"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "shadowrocket/Google/Google.non-domain.resolve.list",
+            "bytes": 213,
+            "sha256": "c9637c1cc862da162437ddaeca8f6f1105fe98bf281c212bf180b7102a312b5e"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "resolve",
+            "format": "list",
+            "path": "shadowrocket/Google/Google.resolve.list",
+            "bytes": 19491,
+            "sha256": "a49aed273b57400a41fb29342b37da3f809abbf1584fa76d8a911b5e08ec874b"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "json",
+            "path": "sing-box/Google/Google.domain.json",
+            "bytes": 17433,
+            "sha256": "5152188eac96fc5a1a118436c60a9bf0e1beb67387851459515e986e515b29e4"
+          },
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "srs",
+            "path": "sing-box/Google/Google.domain.srs",
+            "bytes": 5343,
+            "sha256": "66d882f0471f31a3012472e87d3862a196fbce2afd8c703fa02e363f9394e4f2"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "json",
+            "path": "sing-box/Google/Google.ip.json",
+            "bytes": 209,
+            "sha256": "3e0bcfac962185f36c705fca84ee005564bae06ab35db6d06c31dba70fdd24d8"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "srs",
+            "path": "sing-box/Google/Google.ip.srs",
+            "bytes": 80,
+            "sha256": "1de91953902c1086df74676bc7a2c2367e393105e73cee71a4f743f503baa51f"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Google/Google.json",
+            "bytes": 17606,
+            "sha256": "9492fe498c07c54c8e618925e8c2d72b9cde2f8420e1683f823d4aae584beab0"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Google/Google.srs",
+            "bytes": 5413,
+            "sha256": "5f7c6fe4e67e86f859e2e6d6d21f05ad970f2edb5f2378e7a434f122dd2d4307"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/Google/Google.domain.domainset",
+            "bytes": 10314,
+            "sha256": "d09fe365f7bb2e96967b9682c13b4035d5665f0d4f12ff1bdcf65bfd489212ed"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Google/Google.list",
+            "bytes": 19546,
+            "sha256": "6c3151eb2e4436c11144e94818eda785ab2e34db60a550bd6263b930a1c3c7f9"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/Google/Google.non-domain.list",
+            "bytes": 268,
+            "sha256": "ba6d98c87cc0e54f1c0b5723e48faf737b45e6df03a098e405efb5b0ae4dd582"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "surge/Google/Google.non-domain.resolve.list",
+            "bytes": 213,
+            "sha256": "c9637c1cc862da162437ddaeca8f6f1105fe98bf281c212bf180b7102a312b5e"
+          },
+          {
+            "client": "surge",
+            "variant": "resolve",
+            "format": "list",
+            "path": "surge/Google/Google.resolve.list",
+            "bytes": 19491,
+            "sha256": "a49aed273b57400a41fb29342b37da3f809abbf1584fa76d8a911b5e08ec874b"
+          }
+        ]
+      }
+    },
+    {
+      "name": "YouTube",
+      "rel_out_dir": "Google/YouTube",
+      "source_file": "Google/YouTube/YouTube.list",
+      "input_counts": {
+        "domain_exact": 2,
+        "domain_suffix": 177,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 2,
+        "ipv6_cidr": 1,
+        "total": 183
+      },
+      "output_counts": {
+        "domain_exact": 2,
+        "domain_suffix": 177,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 2,
+        "ipv6_cidr": 1,
+        "total": 183
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/Google/YouTube/YouTube.domain.domainset",
+            "bytes": 2590,
+            "sha256": "fa20b0b1737f8edd77e8b3bac44311080f247b6c9edd4bbfcb1ef2af68e7b6ec"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Google/YouTube/YouTube.list",
+            "bytes": 5036,
+            "sha256": "7e90d17061646130693b99180f39698ec43124721f59005239c2d83c51343b2e"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/Google/YouTube/YouTube.non-domain.list",
+            "bytes": 131,
+            "sha256": "a48fc7ed0582ba05f67d0595c20811f2c8e1ca89d86a8c04b5afeea6861cfa64"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "shadowrocket/Google/YouTube/YouTube.non-domain.resolve.list",
+            "bytes": 98,
+            "sha256": "2e37a727674612d3d8a28beb9502e86a26eea5aaab3ae36d52a0ba1a48bdd253"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "resolve",
+            "format": "list",
+            "path": "shadowrocket/Google/YouTube/YouTube.resolve.list",
+            "bytes": 5003,
+            "sha256": "48e0723a95a3e65068b5ecfd534b0bf6c0b6523fb31d9fe440bb87cadf6cbca7"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "json",
+            "path": "sing-box/Google/YouTube/YouTube.domain.json",
+            "bytes": 4542,
+            "sha256": "a41fe577e3859d3bdb5a83333e30f9fead53ee0bbf88e6d72787cd374c482ad4"
+          },
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "srs",
+            "path": "sing-box/Google/YouTube/YouTube.domain.srs",
+            "bytes": 1168,
+            "sha256": "532eaa34a29dda5a36815e8c54e14a7cf289c085b378bb275adfe7c2d123e766"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "json",
+            "path": "sing-box/Google/YouTube/YouTube.ip.json",
+            "bytes": 158,
+            "sha256": "f781592f7348e1fc99bfdb522a2f5de5c677bfc5cf28ce61465d2ca2c5b84031"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "srs",
+            "path": "sing-box/Google/YouTube/YouTube.ip.srs",
+            "bytes": 59,
+            "sha256": "07f3587604ee7fc47fe0fc6748de059214f578842c0f24a9ba6dd116c4c15ee4"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Google/YouTube/YouTube.json",
+            "bytes": 4664,
+            "sha256": "b729d2f51362ceed370a249db1d140e167760e125504e9e709b476389ae33398"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Google/YouTube/YouTube.srs",
+            "bytes": 1211,
+            "sha256": "f49e2c9cc3ae85a4d95642da3f9295c1fc399f10a4a172d50340cec5b11bac72"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/Google/YouTube/YouTube.domain.domainset",
+            "bytes": 2590,
+            "sha256": "fa20b0b1737f8edd77e8b3bac44311080f247b6c9edd4bbfcb1ef2af68e7b6ec"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Google/YouTube/YouTube.list",
+            "bytes": 5036,
+            "sha256": "7e90d17061646130693b99180f39698ec43124721f59005239c2d83c51343b2e"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/Google/YouTube/YouTube.non-domain.list",
+            "bytes": 131,
+            "sha256": "a48fc7ed0582ba05f67d0595c20811f2c8e1ca89d86a8c04b5afeea6861cfa64"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "surge/Google/YouTube/YouTube.non-domain.resolve.list",
+            "bytes": 98,
+            "sha256": "2e37a727674612d3d8a28beb9502e86a26eea5aaab3ae36d52a0ba1a48bdd253"
+          },
+          {
+            "client": "surge",
+            "variant": "resolve",
+            "format": "list",
+            "path": "surge/Google/YouTube/YouTube.resolve.list",
+            "bytes": 5003,
+            "sha256": "48e0723a95a3e65068b5ecfd534b0bf6c0b6523fb31d9fe440bb87cadf6cbca7"
+          }
+        ]
+      }
+    },
+    {
+      "name": "YouTubeMusic",
+      "rel_out_dir": "Google/YouTubeMusic",
+      "source_file": "Google/YouTubeMusic/YouTubeMusic.list",
+      "input_counts": {
+        "domain_exact": 1,
+        "domain_suffix": 0,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 1
+      },
+      "output_counts": {
+        "domain_exact": 1,
+        "domain_suffix": 0,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 1
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Google/YouTubeMusic/YouTubeMusic.domainset",
+            "bytes": 18,
+            "sha256": "8262f564847f4121a2579bb771d861b12c820b4364482be15328ec81be3beecf"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Google/YouTubeMusic/YouTubeMusic.list",
+            "bytes": 25,
+            "sha256": "cc4be7255843b6d0843cfb6f4fc99c541b75e99dcde67b35c03d69faa5d29bbb"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Google/YouTubeMusic/YouTubeMusic.json",
+            "bytes": 103,
+            "sha256": "ccea4294acae099b7fa9d36228d14c6717eae60a85e17006fa8df466c47f2e41"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Google/YouTubeMusic/YouTubeMusic.srs",
+            "bytes": 53,
+            "sha256": "67d0a11d519ed3ad5cadbdbf40c8b8ab96dc6992cb2af34976fe940271c7e057"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Google/YouTubeMusic/YouTubeMusic.domainset",
+            "bytes": 18,
+            "sha256": "8262f564847f4121a2579bb771d861b12c820b4364482be15328ec81be3beecf"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Google/YouTubeMusic/YouTubeMusic.list",
+            "bytes": 25,
+            "sha256": "cc4be7255843b6d0843cfb6f4fc99c541b75e99dcde67b35c03d69faa5d29bbb"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Heroku",
+      "rel_out_dir": "Heroku",
+      "source_file": "Heroku/Heroku.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 12,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 12
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 12,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 12
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Heroku/Heroku.domainset",
+            "bytes": 166,
+            "sha256": "dc9ea5e424b54414a3365e8151eeb0c46722f149a9e8c706a27f25e9c3e3a6c9"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Heroku/Heroku.list",
+            "bytes": 322,
+            "sha256": "27d5ef254433eba7d6992579d472998a2d2d70887632c50a6d3ce1295ef6e6cb"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Heroku/Heroku.json",
+            "bytes": 367,
+            "sha256": "f87cf6bebc617c12aa226d4bfd8110b6717ffcaba17a38e5c98c125816064eac"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Heroku/Heroku.srs",
+            "bytes": 160,
+            "sha256": "00f7c4c0c62a5254b4b8437e9e3edba4a92bc3a2e4323cfadf74d6f096e36ed4"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Heroku/Heroku.domainset",
+            "bytes": 166,
+            "sha256": "dc9ea5e424b54414a3365e8151eeb0c46722f149a9e8c706a27f25e9c3e3a6c9"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Heroku/Heroku.list",
+            "bytes": 322,
+            "sha256": "27d5ef254433eba7d6992579d472998a2d2d70887632c50a6d3ce1295ef6e6cb"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Instagram",
+      "rel_out_dir": "Instagram",
+      "source_file": "Instagram/Instagram.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 7,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 8
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 7,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 8
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/Instagram/Instagram.domain.domainset",
+            "bytes": 86,
+            "sha256": "4f901d66333fe0a35d2ddc4dd4c9fec8cea4d864c711e6a50f24ae7826a8fdbc"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Instagram/Instagram.list",
+            "bytes": 202,
+            "sha256": "4250595ff6c584e4a1b0eda9226ebc3a25f839b1565418b50146f7f1ba055489"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/Instagram/Instagram.non-domain.list",
+            "bytes": 25,
+            "sha256": "ec5f5afe24268c560d00db0190802ea623dba381d6f312501237d81e58c9652f"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Instagram/Instagram.json",
+            "bytes": 292,
+            "sha256": "affcdf368f8b8883de43838853dccfabac73266e41358e8a53a8ae03add684d7"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Instagram/Instagram.srs",
+            "bytes": 113,
+            "sha256": "e33f31fb215e97f73ce22c1001b476421a0808ce8f4c1c7dd47a5a59f1fe9943"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/Instagram/Instagram.domain.domainset",
+            "bytes": 86,
+            "sha256": "4f901d66333fe0a35d2ddc4dd4c9fec8cea4d864c711e6a50f24ae7826a8fdbc"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Instagram/Instagram.list",
+            "bytes": 202,
+            "sha256": "4250595ff6c584e4a1b0eda9226ebc3a25f839b1565418b50146f7f1ba055489"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/Instagram/Instagram.non-domain.list",
+            "bytes": 25,
+            "sha256": "ec5f5afe24268c560d00db0190802ea623dba381d6f312501237d81e58c9652f"
+          }
+        ]
+      }
+    },
+    {
+      "name": "JetBrains",
+      "rel_out_dir": "JetBrains",
+      "source_file": "JetBrains/JetBrains.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 21,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 21
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 21,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 21
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/JetBrains/JetBrains.domainset",
+            "bytes": 294,
+            "sha256": "b9dddbda8e05510820ddec63d74c096ee1719f916efa333acdacb17aeb7f3f00"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/JetBrains/JetBrains.list",
+            "bytes": 567,
+            "sha256": "87f74bf9589d7d8d040816bcd5cc82796286ee37496c76a68859f78c2bd8724c"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/JetBrains/JetBrains.json",
+            "bytes": 585,
+            "sha256": "1f750d2cd9c2e305b911a4eae55b2ed0450a34234d649f22cfb6a1815f7c6846"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/JetBrains/JetBrains.srs",
+            "bytes": 248,
+            "sha256": "80e470d9ecb31b04068c4a15e3cc02c88286d5c9f5e5941f8e5a268c826dc30b"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/JetBrains/JetBrains.domainset",
+            "bytes": 294,
+            "sha256": "b9dddbda8e05510820ddec63d74c096ee1719f916efa333acdacb17aeb7f3f00"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/JetBrains/JetBrains.list",
+            "bytes": 567,
+            "sha256": "87f74bf9589d7d8d040816bcd5cc82796286ee37496c76a68859f78c2bd8724c"
+          }
+        ]
+      }
+    },
+    {
+      "name": "LAN",
+      "rel_out_dir": "LAN",
+      "source_file": "LAN/LAN.list",
+      "input_counts": {
+        "domain_exact": 6,
+        "domain_suffix": 118,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 14,
+        "ipv6_cidr": 4,
+        "total": 142
+      },
+      "output_counts": {
+        "domain_exact": 6,
+        "domain_suffix": 118,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 14,
+        "ipv6_cidr": 4,
+        "total": 142
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/LAN/LAN.domain.domainset",
+            "bytes": 2545,
+            "sha256": "98562a1b24ea59376582a22c031e59db79fe2008a0aade2f1b0772ae68c9f82e"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/LAN/LAN.list",
+            "bytes": 4691,
+            "sha256": "6cd20d4177dd28ded1a1095e83e11d531d7af6b9d309fa51c27a13050ecb155b"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/LAN/LAN.non-domain.list",
+            "bytes": 570,
+            "sha256": "6686edb204603d841187c07fd20d18bcb0380461e6d344845b0ce8734fa7567c"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "shadowrocket/LAN/LAN.non-domain.resolve.list",
+            "bytes": 372,
+            "sha256": "4b2319dfe5cc4dfeeb7a360fc05cfcd7f54d99895392cf38d0353eddf1bd40a4"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "resolve",
+            "format": "list",
+            "path": "shadowrocket/LAN/LAN.resolve.list",
+            "bytes": 4493,
+            "sha256": "7da6865d7d9301477f10088931b74d325d34832d23ae561b8f8809df5cdfdd42"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "json",
+            "path": "sing-box/LAN/LAN.domain.json",
+            "bytes": 3898,
+            "sha256": "7aed97428be49f3aefdac32921a90348b01ac952d2175c640dc56a597dfac916"
+          },
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "srs",
+            "path": "sing-box/LAN/LAN.domain.srs",
+            "bytes": 594,
+            "sha256": "cd25dcb4d7750d6b330d915fa727c072e99d42536d64f9085e24eb02fec428a2"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "json",
+            "path": "sing-box/LAN/LAN.ip.json",
+            "bytes": 497,
+            "sha256": "b6b539f183da6876c6bda8ada5e523d357a2377e09935e51fb53dfe8ff10659d"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "srs",
+            "path": "sing-box/LAN/LAN.ip.srs",
+            "bytes": 144,
+            "sha256": "f70eddc8d1bed904627fd411ecd4a337de499f7e868d2dfc3a24d16e81012308"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/LAN/LAN.json",
+            "bytes": 4359,
+            "sha256": "48b19ab886e1dfd0bfe78412cabe2f4d23230a5eda2cfa7c838563876e21f69b"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/LAN/LAN.srs",
+            "bytes": 728,
+            "sha256": "4554de943d8376190cf6e63ce86a009267be154b51a1ec0703eb4f1f1767035f"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/LAN/LAN.domain.domainset",
+            "bytes": 2545,
+            "sha256": "98562a1b24ea59376582a22c031e59db79fe2008a0aade2f1b0772ae68c9f82e"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/LAN/LAN.list",
+            "bytes": 4691,
+            "sha256": "6cd20d4177dd28ded1a1095e83e11d531d7af6b9d309fa51c27a13050ecb155b"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/LAN/LAN.non-domain.list",
+            "bytes": 570,
+            "sha256": "6686edb204603d841187c07fd20d18bcb0380461e6d344845b0ce8734fa7567c"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "surge/LAN/LAN.non-domain.resolve.list",
+            "bytes": 372,
+            "sha256": "4b2319dfe5cc4dfeeb7a360fc05cfcd7f54d99895392cf38d0353eddf1bd40a4"
+          },
+          {
+            "client": "surge",
+            "variant": "resolve",
+            "format": "list",
+            "path": "surge/LAN/LAN.resolve.list",
+            "bytes": 4493,
+            "sha256": "7da6865d7d9301477f10088931b74d325d34832d23ae561b8f8809df5cdfdd42"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Line",
+      "rel_out_dir": "Line",
+      "source_file": "Line/Line.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 8,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 16,
+        "ipv6_cidr": 0,
+        "total": 24
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 8,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 16,
+        "ipv6_cidr": 0,
+        "total": 24
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/Line/Line.domain.domainset",
+            "bytes": 97,
+            "sha256": "a808db07078d421e9e6fc90abcaa89c42896bf221bfd8151e46e3588c7758803"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Line/Line.list",
+            "bytes": 770,
+            "sha256": "5b71200aad78b1c09d93092666e7029ee4dab98c61cdaed04ef24d18f1122507"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/Line/Line.non-domain.list",
+            "bytes": 569,
+            "sha256": "afb58ff1c48274480855e0d13a511a7cd92d2ca10520bbe43788e6c0d2abf747"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "shadowrocket/Line/Line.non-domain.resolve.list",
+            "bytes": 393,
+            "sha256": "f79b347d1cd7935e09a9eedb153cc836d465b5aa10821ec71b75e758ac1670d9"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "resolve",
+            "format": "list",
+            "path": "shadowrocket/Line/Line.resolve.list",
+            "bytes": 594,
+            "sha256": "d1a457980c8f08b6baface418889a9edc26acf9c28b92b20e576aa4dd4dd3de7"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "json",
+            "path": "sing-box/Line/Line.domain.json",
+            "bytes": 258,
+            "sha256": "51ab612ac8eecbed65586dca44269746697742796a26716e09719d0b1b508402"
+          },
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "srs",
+            "path": "sing-box/Line/Line.domain.srs",
+            "bytes": 128,
+            "sha256": "14e8fac10943fe18e729273e3f53dcc789d9553844c138705b0ddf4715c12ef6"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "json",
+            "path": "sing-box/Line/Line.ip.json",
+            "bytes": 516,
+            "sha256": "40d3d0c85afbbac53b29bae091fe71d68f240cf07b0018ca4f12721308bbaeb0"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "srs",
+            "path": "sing-box/Line/Line.ip.srs",
+            "bytes": 126,
+            "sha256": "bb0ef20ad8aa4cb2a93bef7cc83144cb6c3dd87adc21448ccfee297d38c46226"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Line/Line.json",
+            "bytes": 738,
+            "sha256": "c309a9e406beb9e581c97199a05e30634caa48156936d6dcb1f8e0e6cc385572"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Line/Line.srs",
+            "bytes": 234,
+            "sha256": "8fd343e9a9c518aae18a9701ff854aee40803b400a48ce64ef702f5ab59659c7"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/Line/Line.domain.domainset",
+            "bytes": 97,
+            "sha256": "a808db07078d421e9e6fc90abcaa89c42896bf221bfd8151e46e3588c7758803"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Line/Line.list",
+            "bytes": 770,
+            "sha256": "5b71200aad78b1c09d93092666e7029ee4dab98c61cdaed04ef24d18f1122507"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/Line/Line.non-domain.list",
+            "bytes": 569,
+            "sha256": "afb58ff1c48274480855e0d13a511a7cd92d2ca10520bbe43788e6c0d2abf747"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "surge/Line/Line.non-domain.resolve.list",
+            "bytes": 393,
+            "sha256": "f79b347d1cd7935e09a9eedb153cc836d465b5aa10821ec71b75e758ac1670d9"
+          },
+          {
+            "client": "surge",
+            "variant": "resolve",
+            "format": "list",
+            "path": "surge/Line/Line.resolve.list",
+            "bytes": 594,
+            "sha256": "d1a457980c8f08b6baface418889a9edc26acf9c28b92b20e576aa4dd4dd3de7"
+          }
+        ]
+      }
+    },
+    {
+      "name": "LineTV",
+      "rel_out_dir": "LineTV",
+      "source_file": "LineTV/LineTV.list",
+      "input_counts": {
+        "domain_exact": 3,
+        "domain_suffix": 5,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 8
+      },
+      "output_counts": {
+        "domain_exact": 3,
+        "domain_suffix": 5,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 8
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/LineTV/LineTV.domainset",
+            "bytes": 177,
+            "sha256": "d412023b4eb9509ba73c02219e24d5510384ad493664924ea6588b2831521218"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/LineTV/LineTV.list",
+            "bytes": 263,
+            "sha256": "cafbac842b7a876d3cbfbfa9b2cc3ba75de0655b6be3b901bad81f846b255c7a"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/LineTV/LineTV.json",
+            "bytes": 367,
+            "sha256": "ef702805d25d1c9a3b774303bae157ce63f6ffa1e6ec43265dd229c00d10a5f1"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/LineTV/LineTV.srs",
+            "bytes": 167,
+            "sha256": "cd55830679d4effbdf66beb720bd176f6b2a645ba6f0081b853f7d3c0b4f8abb"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/LineTV/LineTV.domainset",
+            "bytes": 177,
+            "sha256": "d412023b4eb9509ba73c02219e24d5510384ad493664924ea6588b2831521218"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/LineTV/LineTV.list",
+            "bytes": 263,
+            "sha256": "cafbac842b7a876d3cbfbfa9b2cc3ba75de0655b6be3b901bad81f846b255c7a"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Microsoft",
+      "rel_out_dir": "Microsoft",
+      "source_file": "Microsoft/Microsoft.list",
+      "input_counts": {
+        "domain_exact": 1,
+        "domain_suffix": 663,
+        "domain_keyword": 4,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 668
+      },
+      "output_counts": {
+        "domain_exact": 1,
+        "domain_suffix": 663,
+        "domain_keyword": 4,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 668
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/Microsoft/Microsoft.domain.domainset",
+            "bytes": 11535,
+            "sha256": "e9d7965701e7970bfac6b6e1734a07966cf3a1ba693c053223c0fc103d4f4eaa"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Microsoft/Microsoft.list",
+            "bytes": 20254,
+            "sha256": "b011c5d86627fb1aa26cc3e97cedb23f13f1895e85ecb6ddfcdfc69f608fa80b"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/Microsoft/Microsoft.non-domain.list",
+            "bytes": 93,
+            "sha256": "c2c754da75bb32ada0737f2c5e910f40a740363446970aaf8bf37a3e855c0000"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Microsoft/Microsoft.json",
+            "bytes": 18394,
+            "sha256": "2c2c6a9083df8ef3fda24f0d8df50bd1156fda76bc82db1fef83458a88f71293"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Microsoft/Microsoft.srs",
+            "bytes": 6104,
+            "sha256": "b835d0dfb0477cc644eea57d7ff4bb0d14b6263a18c2040a7be6192a301ee2d6"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/Microsoft/Microsoft.domain.domainset",
+            "bytes": 11535,
+            "sha256": "e9d7965701e7970bfac6b6e1734a07966cf3a1ba693c053223c0fc103d4f4eaa"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Microsoft/Microsoft.list",
+            "bytes": 20254,
+            "sha256": "b011c5d86627fb1aa26cc3e97cedb23f13f1895e85ecb6ddfcdfc69f608fa80b"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/Microsoft/Microsoft.non-domain.list",
+            "bytes": 93,
+            "sha256": "c2c754da75bb32ada0737f2c5e910f40a740363446970aaf8bf37a3e855c0000"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Netflix",
+      "rel_out_dir": "Netflix",
+      "source_file": "Netflix/Netflix.list",
+      "input_counts": {
+        "domain_exact": 2,
+        "domain_suffix": 27,
+        "domain_keyword": 4,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 14,
+        "ipv6_cidr": 4,
+        "total": 51
+      },
+      "output_counts": {
+        "domain_exact": 2,
+        "domain_suffix": 27,
+        "domain_keyword": 4,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 14,
+        "ipv6_cidr": 4,
+        "total": 51
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/Netflix/Netflix.domain.domainset",
+            "bytes": 534,
+            "sha256": "201a77ce030ec5dffb6e6ce7e4a7c04652762aeebaad0bfab2684686a758792a"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Netflix/Netflix.list",
+            "bytes": 1665,
+            "sha256": "f28709dac2fa9666441133378a165fdb3229e6e63288cbcb26bb0761779662c6"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/Netflix/Netflix.non-domain.list",
+            "bytes": 766,
+            "sha256": "bbe56fff5207e69e57fac168ed611a22ff9d1e439e17011416913323e3037d83"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "shadowrocket/Netflix/Netflix.non-domain.resolve.list",
+            "bytes": 568,
+            "sha256": "e4e7436619849bd8be16cc45afe2c0861e5d036a0e87b3f641ff7ba6f03cce99"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "resolve",
+            "format": "list",
+            "path": "shadowrocket/Netflix/Netflix.resolve.list",
+            "bytes": 1467,
+            "sha256": "ad85f35caa698d42510f7e64141022610f877cc1cc1836e104ef11388e5854be"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "json",
+            "path": "sing-box/Netflix/Netflix.domain.json",
+            "bytes": 1095,
+            "sha256": "34461d4090ea8a3864e21b2c8816525b94ef0b8b505f1dd1502da1acc2aa61ca"
+          },
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "srs",
+            "path": "sing-box/Netflix/Netflix.domain.srs",
+            "bytes": 391,
+            "sha256": "1a0bfdc71090ba28552da6b7de0695881e14112b76fc42d5c6d3e50f77cf7a8a"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "json",
+            "path": "sing-box/Netflix/Netflix.ip.json",
+            "bytes": 549,
+            "sha256": "27e56b6bfc6d7b7dcb2a3f0c57abc0d20c134b1c3254847d2e4d39e5f47b4916"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "srs",
+            "path": "sing-box/Netflix/Netflix.ip.srs",
+            "bytes": 207,
+            "sha256": "efa29653f417a3c2a4dc6bff259a4cfe3a7a5ef4fbd8f30242c9b4698434b66b"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Netflix/Netflix.json",
+            "bytes": 1608,
+            "sha256": "5ee1979ced09748b96f09e36daac3c177b3b59ebefd6eb673f68f492349c83f0"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Netflix/Netflix.srs",
+            "bytes": 588,
+            "sha256": "d4965f7113cc8651930c1a2cead72f469b6cac784fd8b11784584ad02de81390"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/Netflix/Netflix.domain.domainset",
+            "bytes": 534,
+            "sha256": "201a77ce030ec5dffb6e6ce7e4a7c04652762aeebaad0bfab2684686a758792a"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Netflix/Netflix.list",
+            "bytes": 1665,
+            "sha256": "f28709dac2fa9666441133378a165fdb3229e6e63288cbcb26bb0761779662c6"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/Netflix/Netflix.non-domain.list",
+            "bytes": 766,
+            "sha256": "bbe56fff5207e69e57fac168ed611a22ff9d1e439e17011416913323e3037d83"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "surge/Netflix/Netflix.non-domain.resolve.list",
+            "bytes": 568,
+            "sha256": "e4e7436619849bd8be16cc45afe2c0861e5d036a0e87b3f641ff7ba6f03cce99"
+          },
+          {
+            "client": "surge",
+            "variant": "resolve",
+            "format": "list",
+            "path": "surge/Netflix/Netflix.resolve.list",
+            "bytes": 1467,
+            "sha256": "ad85f35caa698d42510f7e64141022610f877cc1cc1836e104ef11388e5854be"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Notion",
+      "rel_out_dir": "Notion",
+      "source_file": "Notion/Notion.list",
+      "input_counts": {
+        "domain_exact": 1,
+        "domain_suffix": 7,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 8
+      },
+      "output_counts": {
+        "domain_exact": 1,
+        "domain_suffix": 7,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 8
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Notion/Notion.domainset",
+            "bytes": 144,
+            "sha256": "247c591e9c656052074e598c0bf1391f15d9202903cd10f5f1427898f7d8cb8b"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Notion/Notion.list",
+            "bytes": 242,
+            "sha256": "e266792e37e3403068d930d0b73a3c59787a97ad15a5bcdb4e3a81918099723d"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Notion/Notion.json",
+            "bytes": 332,
+            "sha256": "0dc955eafb92e24340af9a00b29878ccb083531215aa23e61020cdd0151ce65c"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Notion/Notion.srs",
+            "bytes": 145,
+            "sha256": "786f8cbdf6fae3c23c892642fa2d04ee738d708927138d86a7f15ee7edd313c2"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Notion/Notion.domainset",
+            "bytes": 144,
+            "sha256": "247c591e9c656052074e598c0bf1391f15d9202903cd10f5f1427898f7d8cb8b"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Notion/Notion.list",
+            "bytes": 242,
+            "sha256": "e266792e37e3403068d930d0b73a3c59787a97ad15a5bcdb4e3a81918099723d"
+          }
+        ]
+      }
+    },
+    {
+      "name": "OpenAI",
+      "rel_out_dir": "OpenAI",
+      "source_file": "OpenAI/OpenAI.list",
+      "input_counts": {
+        "domain_exact": 7,
+        "domain_suffix": 19,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 27
+      },
+      "output_counts": {
+        "domain_exact": 7,
+        "domain_suffix": 19,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 27
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/OpenAI/OpenAI.domain.domainset",
+            "bytes": 572,
+            "sha256": "eb5da632f175be49adc32b05da7bf453880347d845d7cb53e27482ce5d2f0f43"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/OpenAI/OpenAI.list",
+            "bytes": 890,
+            "sha256": "63064a0d1b2f497bd7cf0ce6bf1ba47b8533bd1c87f8eebc4acd43c7d10f264c"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/OpenAI/OpenAI.non-domain.list",
+            "bytes": 22,
+            "sha256": "ffa4cc6bca4bb8fedc7d82095af1be61ff59cbc14373f5a699c3b79a5e6bd897"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/OpenAI/OpenAI.json",
+            "bytes": 998,
+            "sha256": "1dd01dc9ebaa8c62188916c36f51f9121b54aeeefbb23ca7b199465a2d90e086"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/OpenAI/OpenAI.srs",
+            "bytes": 415,
+            "sha256": "31bfa85f6b444e0c8d9b548f8c57586143ba98929f70097bbd0daf4c96f1e1f4"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/OpenAI/OpenAI.domain.domainset",
+            "bytes": 572,
+            "sha256": "eb5da632f175be49adc32b05da7bf453880347d845d7cb53e27482ce5d2f0f43"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/OpenAI/OpenAI.list",
+            "bytes": 890,
+            "sha256": "63064a0d1b2f497bd7cf0ce6bf1ba47b8533bd1c87f8eebc4acd43c7d10f264c"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/OpenAI/OpenAI.non-domain.list",
+            "bytes": 22,
+            "sha256": "ffa4cc6bca4bb8fedc7d82095af1be61ff59cbc14373f5a699c3b79a5e6bd897"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Oracle",
+      "rel_out_dir": "Oracle",
+      "source_file": "Oracle/Oracle.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 11,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 11
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 11,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 11
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Oracle/Oracle.domainset",
+            "bytes": 146,
+            "sha256": "655fb90e0757bf1df5496bf13ae19a1876f958f75c973b856ebfe56ed38ff78c"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Oracle/Oracle.list",
+            "bytes": 289,
+            "sha256": "8104d6e387c9ec324b932e47906eb69adaffb904c79b53caba8044d008d9675b"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Oracle/Oracle.json",
+            "bytes": 337,
+            "sha256": "0c55546f92a5da476557f44d2bb6f824a1620ac034bf0d4d0c31073fe02eb75b"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Oracle/Oracle.srs",
+            "bytes": 158,
+            "sha256": "d096cd8ebadfd9478dc2825c3a61a4ac7e6bdb185e87c5043937e521643790d8"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Oracle/Oracle.domainset",
+            "bytes": 146,
+            "sha256": "655fb90e0757bf1df5496bf13ae19a1876f958f75c973b856ebfe56ed38ff78c"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Oracle/Oracle.list",
+            "bytes": 289,
+            "sha256": "8104d6e387c9ec324b932e47906eb69adaffb904c79b53caba8044d008d9675b"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PayPal",
+      "rel_out_dir": "PayPal",
+      "source_file": "PayPal/PayPal.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 246,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 247
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 246,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 247
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/PayPal/PayPal.domain.domainset",
+            "bytes": 4425,
+            "sha256": "9290282ffd8fd44dd18cd700e9ab160a6c67ce50c91b6d7f4b848c1525425d31"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/PayPal/PayPal.list",
+            "bytes": 7645,
+            "sha256": "1c1e4f8459588bf0678fca29bf1f9e084c8b1151a4274400440e7d9784e11420"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/PayPal/PayPal.non-domain.list",
+            "bytes": 22,
+            "sha256": "69a056e1c3df492b09e11c1991608fefe7273a14c25c26eb617d899ece5bd73b"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/PayPal/PayPal.json",
+            "bytes": 7018,
+            "sha256": "edb8fdb7793e04cf24de3f28fceef41e637a360c731b30989ca7bcbf16108b76"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/PayPal/PayPal.srs",
+            "bytes": 2361,
+            "sha256": "0d9a2e45fdf2807854063316cde300cebee17c62d2eec9a8861214d70fd580de"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/PayPal/PayPal.domain.domainset",
+            "bytes": 4425,
+            "sha256": "9290282ffd8fd44dd18cd700e9ab160a6c67ce50c91b6d7f4b848c1525425d31"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/PayPal/PayPal.list",
+            "bytes": 7645,
+            "sha256": "1c1e4f8459588bf0678fca29bf1f9e084c8b1151a4274400440e7d9784e11420"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/PayPal/PayPal.non-domain.list",
+            "bytes": 22,
+            "sha256": "69a056e1c3df492b09e11c1991608fefe7273a14c25c26eb617d899ece5bd73b"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PikPak",
+      "rel_out_dir": "PikPak",
+      "source_file": "PikPak/PikPak.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 10,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 11
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 10,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 11
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/PikPak/PikPak.domain.domainset",
+            "bytes": 203,
+            "sha256": "22bfe4ed428cb75cf7acd6028bfc8e1b063063bd4d85869fe603a02f9c399f47"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/PikPak/PikPak.list",
+            "bytes": 357,
+            "sha256": "6f708c16cda7aa9311b2c4eb8f350840d1779f6846d8e09709b730fb3f17d985"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/PikPak/PikPak.non-domain.list",
+            "bytes": 24,
+            "sha256": "1e664fdf3f70a2d0bc904c97356609628d2f22053c9ab087e781103db6a8a77c"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/PikPak/PikPak.json",
+            "bytes": 438,
+            "sha256": "76069b12a950b7eeeccba6b6cb7b3ea7c825190e6e06dfeb7f87796953ec9096"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/PikPak/PikPak.srs",
+            "bytes": 187,
+            "sha256": "fca9432b648e114636a196cd27f16614f1bcaf44106609133ee8328cd9ae370c"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/PikPak/PikPak.domain.domainset",
+            "bytes": 203,
+            "sha256": "22bfe4ed428cb75cf7acd6028bfc8e1b063063bd4d85869fe603a02f9c399f47"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/PikPak/PikPak.list",
+            "bytes": 357,
+            "sha256": "6f708c16cda7aa9311b2c4eb8f350840d1779f6846d8e09709b730fb3f17d985"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/PikPak/PikPak.non-domain.list",
+            "bytes": 24,
+            "sha256": "1e664fdf3f70a2d0bc904c97356609628d2f22053c9ab087e781103db6a8a77c"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Pixiv",
+      "rel_out_dir": "Pixiv",
+      "source_file": "Pixiv/Pixiv.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 8,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 8
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 8,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 8
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Pixiv/Pixiv.domainset",
+            "bytes": 88,
+            "sha256": "3b05ff0ac5f926384e016b12c54b4b667ecd58c4d75626f8a069d3036ba92212"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Pixiv/Pixiv.list",
+            "bytes": 192,
+            "sha256": "96aad0d729e20d964ac1d64077c3f5ad7c15cf5a77ee6d59e10e69d82f48494c"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Pixiv/Pixiv.json",
+            "bytes": 249,
+            "sha256": "7ec135e7b4635bda76d6a80dd78a3e9d3655282f2b0bf963df4e22a788675a8d"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Pixiv/Pixiv.srs",
+            "bytes": 116,
+            "sha256": "333c21447b5ca76271c785c5215aa2f2cc99f719e39dfe90b30d4d745146dc2e"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Pixiv/Pixiv.domainset",
+            "bytes": 88,
+            "sha256": "3b05ff0ac5f926384e016b12c54b4b667ecd58c4d75626f8a069d3036ba92212"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Pixiv/Pixiv.list",
+            "bytes": 192,
+            "sha256": "96aad0d729e20d964ac1d64077c3f5ad7c15cf5a77ee6d59e10e69d82f48494c"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Python",
+      "rel_out_dir": "Python",
+      "source_file": "Python/Python.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 6,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 6
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 6,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 6
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Python/Python.domainset",
+            "bytes": 69,
+            "sha256": "625aa92a066e05de467306e4167f303e149dc880a9d83c676fc2126d724f650d"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Python/Python.list",
+            "bytes": 147,
+            "sha256": "22c0973792c755a6b44a25aab5bc94d1772d889f4be0423a44f0e6481c8a316d"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Python/Python.json",
+            "bytes": 210,
+            "sha256": "46f1d37b6f73d25d05dc4f311d148c9283570134989ce66dcff973deda60b98e"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Python/Python.srs",
+            "bytes": 96,
+            "sha256": "32ca10e97d8c89dd8353806f13f560fa77320f772ccc4bf84dd16a00c9da4c7e"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Python/Python.domainset",
+            "bytes": 69,
+            "sha256": "625aa92a066e05de467306e4167f303e149dc880a9d83c676fc2126d724f650d"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Python/Python.list",
+            "bytes": 147,
+            "sha256": "22c0973792c755a6b44a25aab5bc94d1772d889f4be0423a44f0e6481c8a316d"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Reddit",
+      "rel_out_dir": "Reddit",
+      "source_file": "Reddit/Reddit.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 6,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 6
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 6,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 6
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Reddit/Reddit.domainset",
+            "bytes": 91,
+            "sha256": "e66d09d21d2aeef8232b904d2e0da7fef3ed2f5aacc559148f10ed8e221cafcd"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Reddit/Reddit.list",
+            "bytes": 169,
+            "sha256": "2b1007bd2ee0a0fbe7babda2fa9b7155c0329b21ea51a7a205cf44666f18d01f"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Reddit/Reddit.json",
+            "bytes": 232,
+            "sha256": "b509c01e593bae79be6458699e6abfeb94f07be996a95736f1ad7986eee2623e"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Reddit/Reddit.srs",
+            "bytes": 116,
+            "sha256": "d119cd698bcede931594ef8abe51520c86989afa12b757efd800b292fb88869f"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Reddit/Reddit.domainset",
+            "bytes": 91,
+            "sha256": "e66d09d21d2aeef8232b904d2e0da7fef3ed2f5aacc559148f10ed8e221cafcd"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Reddit/Reddit.list",
+            "bytes": 169,
+            "sha256": "2b1007bd2ee0a0fbe7babda2fa9b7155c0329b21ea51a7a205cf44666f18d01f"
+          }
+        ]
+      }
+    },
+    {
+      "name": "STUN",
+      "rel_out_dir": "STUN",
+      "source_file": "STUN/STUN.list",
+      "input_counts": {
+        "domain_exact": 350,
+        "domain_suffix": 0,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 16,
+        "total": 366
+      },
+      "output_counts": {
+        "domain_exact": 350,
+        "domain_suffix": 0,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 16,
+        "total": 366
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/STUN/STUN.domain.domainset",
+            "bytes": 6235,
+            "sha256": "c7f148d2642a43b9b3b8d9f373f254225b11cba87aa75a91ad03e47838e16bd4"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/STUN/STUN.list",
+            "bytes": 9447,
+            "sha256": "4ce5f42bc50095f7fa63037187da2bad61d0aca7099f978ef9d772a27966367c"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/STUN/STUN.non-domain.list",
+            "bytes": 762,
+            "sha256": "7e281381d84a7fdf1bec0ed6164fca0ec6c64190f3fe9c22d30e7852c9e45ada"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "shadowrocket/STUN/STUN.non-domain.resolve.list",
+            "bytes": 586,
+            "sha256": "fbb346ae0eb21dce056ca7f2dcae2ae6aedbbcdfc41d0ecd520f0e079f3cd070"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "resolve",
+            "format": "list",
+            "path": "shadowrocket/STUN/STUN.resolve.list",
+            "bytes": 9271,
+            "sha256": "e05d859d39588f4101caff140f2924c33193b196600a202ad0f307296a68b784"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "json",
+            "path": "sing-box/STUN/STUN.domain.json",
+            "bytes": 10159,
+            "sha256": "ab732ebaeb8d94664d2ad4fa20397db11ae26c6dcf00a976f199efb0cb0f2934"
+          },
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "srs",
+            "path": "sing-box/STUN/STUN.domain.srs",
+            "bytes": 3385,
+            "sha256": "af80fe2a6dd0eea22af9c0a5aaff315f4b2f1179ac5d317e59456baf605ed336"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "json",
+            "path": "sing-box/STUN/STUN.ip.json",
+            "bytes": 693,
+            "sha256": "14dbe3cabbcd274fb039a456def32444bdd97e77a0f24644ec9984be531a86d8"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "srs",
+            "path": "sing-box/STUN/STUN.ip.srs",
+            "bytes": 193,
+            "sha256": "8881db087f46af461648061d34713aa2405db55397b598c8f95e51ecd0a09800"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/STUN/STUN.json",
+            "bytes": 10816,
+            "sha256": "1ccd9a16698a485f086d0b9deee008b24cd308463ceb38b2bb77d106ccf6075d"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/STUN/STUN.srs",
+            "bytes": 3599,
+            "sha256": "70a2ae9f4ddcd4c9571e71bc02097ff914c832779501ce17b9d3ca7b980ec781"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/STUN/STUN.domain.domainset",
+            "bytes": 6235,
+            "sha256": "c7f148d2642a43b9b3b8d9f373f254225b11cba87aa75a91ad03e47838e16bd4"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/STUN/STUN.list",
+            "bytes": 9447,
+            "sha256": "4ce5f42bc50095f7fa63037187da2bad61d0aca7099f978ef9d772a27966367c"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/STUN/STUN.non-domain.list",
+            "bytes": 762,
+            "sha256": "7e281381d84a7fdf1bec0ed6164fca0ec6c64190f3fe9c22d30e7852c9e45ada"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "surge/STUN/STUN.non-domain.resolve.list",
+            "bytes": 586,
+            "sha256": "fbb346ae0eb21dce056ca7f2dcae2ae6aedbbcdfc41d0ecd520f0e079f3cd070"
+          },
+          {
+            "client": "surge",
+            "variant": "resolve",
+            "format": "list",
+            "path": "surge/STUN/STUN.resolve.list",
+            "bytes": 9271,
+            "sha256": "e05d859d39588f4101caff140f2924c33193b196600a202ad0f307296a68b784"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Spotify",
+      "rel_out_dir": "Spotify",
+      "source_file": "Spotify/Spotify.list",
+      "input_counts": {
+        "domain_exact": 6,
+        "domain_suffix": 20,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 27
+      },
+      "output_counts": {
+        "domain_exact": 6,
+        "domain_suffix": 20,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 27
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/Spotify/Spotify.domain.domainset",
+            "bytes": 559,
+            "sha256": "9ac557f8ea423ecd4ec5d9681217cc8a42dcc257b1f136cde2e1c7ee2eee185d"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Spotify/Spotify.list",
+            "bytes": 884,
+            "sha256": "e3fc5b6364c1704dfbbf7627c3403a6dc9592b28d82a460b7b239d6c50b1a480"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/Spotify/Spotify.non-domain.list",
+            "bytes": 23,
+            "sha256": "a4b80bc1235f5442b515f295b1d55c7e00602fb4b547ae70825dfa0ca3df26a2"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Spotify/Spotify.json",
+            "bytes": 985,
+            "sha256": "85735911a7ed010cf6a45c8f6811c8230e7129c01e22ddb4d38582b9ddd94f2c"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Spotify/Spotify.srs",
+            "bytes": 371,
+            "sha256": "4a9a5ed0a770fa54590169b842138023b731b635a75bd1c7fee6d65cb54c4137"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/Spotify/Spotify.domain.domainset",
+            "bytes": 559,
+            "sha256": "9ac557f8ea423ecd4ec5d9681217cc8a42dcc257b1f136cde2e1c7ee2eee185d"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Spotify/Spotify.list",
+            "bytes": 884,
+            "sha256": "e3fc5b6364c1704dfbbf7627c3403a6dc9592b28d82a460b7b239d6c50b1a480"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/Spotify/Spotify.non-domain.list",
+            "bytes": 23,
+            "sha256": "a4b80bc1235f5442b515f295b1d55c7e00602fb4b547ae70825dfa0ca3df26a2"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Steam",
+      "rel_out_dir": "Steam",
+      "source_file": "Steam/Steam.list",
+      "input_counts": {
+        "domain_exact": 2,
+        "domain_suffix": 38,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 40
+      },
+      "output_counts": {
+        "domain_exact": 2,
+        "domain_suffix": 38,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 40
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Steam/Steam.domainset",
+            "bytes": 889,
+            "sha256": "49d31f838a5b8454877d14c3e6782ca6b91d12595e95ea7e5561f6c6003ff982"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Steam/Steam.list",
+            "bytes": 1397,
+            "sha256": "bd2cdf3ed1e095325b0f2054050d270e011acc41714eb479aa7b41015c89e542"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Steam/Steam.json",
+            "bytes": 1398,
+            "sha256": "62d0ec19fb4ba4af832a9d730a430ba04935b263b331b67f529e7007b236a9c8"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Steam/Steam.srs",
+            "bytes": 555,
+            "sha256": "8402e5062072c18c75cebabd893557dd3b3127e913cbb784914921a5a424851d"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Steam/Steam.domainset",
+            "bytes": 889,
+            "sha256": "49d31f838a5b8454877d14c3e6782ca6b91d12595e95ea7e5561f6c6003ff982"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Steam/Steam.list",
+            "bytes": 1397,
+            "sha256": "bd2cdf3ed1e095325b0f2054050d270e011acc41714eb479aa7b41015c89e542"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SteamCN",
+      "rel_out_dir": "SteamCN",
+      "source_file": "SteamCN/SteamCN.list",
+      "input_counts": {
+        "domain_exact": 1,
+        "domain_suffix": 21,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 22
+      },
+      "output_counts": {
+        "domain_exact": 1,
+        "domain_suffix": 21,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 22
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/SteamCN/SteamCN.domainset",
+            "bytes": 449,
+            "sha256": "b3fb5a1fe8274623615f4eb4ab7ecc4c4734c710570ae409216f6216c5460049"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/SteamCN/SteamCN.list",
+            "bytes": 729,
+            "sha256": "753cddab9d7da22121aa28150455c4201365e97911a55726a5b192f85604dda3"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/SteamCN/SteamCN.json",
+            "bytes": 777,
+            "sha256": "edabd0e6cdcda3ba5b4d0847dd12c4c4f9aa8ff1275031f1533867ef16f42b65"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/SteamCN/SteamCN.srs",
+            "bytes": 353,
+            "sha256": "698ac2206dd1214374f5521910dd3c67b11489e21e86b0e8d74b0c476b3efc5a"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/SteamCN/SteamCN.domainset",
+            "bytes": 449,
+            "sha256": "b3fb5a1fe8274623615f4eb4ab7ecc4c4734c710570ae409216f6216c5460049"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/SteamCN/SteamCN.list",
+            "bytes": 729,
+            "sha256": "753cddab9d7da22121aa28150455c4201365e97911a55726a5b192f85604dda3"
+          }
+        ]
+      }
+    },
+    {
+      "name": "TMDB",
+      "rel_out_dir": "TMDB",
+      "source_file": "TMDB/TMDB.list",
+      "input_counts": {
+        "domain_exact": 2,
+        "domain_suffix": 2,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 4
+      },
+      "output_counts": {
+        "domain_exact": 2,
+        "domain_suffix": 2,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 4
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/TMDB/TMDB.domainset",
+            "bytes": 82,
+            "sha256": "0e0a3126c88fdd7046bd27a97242b0738be75870e8054f396790fde2ef7b3ef2"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/TMDB/TMDB.list",
+            "bytes": 122,
+            "sha256": "b2fd024101de3e7445beb428683bd96f3cdd74be5eb43ddb9ce05656481ac4fe"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/TMDB/TMDB.json",
+            "bytes": 231,
+            "sha256": "cfcbc7bed72c001a739d8737a25724801feed218ecea5062868602d7e0a0df40"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/TMDB/TMDB.srs",
+            "bytes": 99,
+            "sha256": "5af8cf00bf99c04f19316a735e91c6dc1520f9c45216d5f6db84767efedfb9e6"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/TMDB/TMDB.domainset",
+            "bytes": 82,
+            "sha256": "0e0a3126c88fdd7046bd27a97242b0738be75870e8054f396790fde2ef7b3ef2"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/TMDB/TMDB.list",
+            "bytes": 122,
+            "sha256": "b2fd024101de3e7445beb428683bd96f3cdd74be5eb43ddb9ce05656481ac4fe"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Telegram",
+      "rel_out_dir": "Telegram",
+      "source_file": "Telegram/Telegram.list",
+      "input_counts": {
+        "domain_exact": 2,
+        "domain_suffix": 24,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 6,
+        "ipv6_cidr": 4,
+        "total": 37
+      },
+      "output_counts": {
+        "domain_exact": 2,
+        "domain_suffix": 24,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 6,
+        "ipv6_cidr": 4,
+        "total": 37
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/Telegram/Telegram.domain.domainset",
+            "bytes": 334,
+            "sha256": "6ed64bb74592e2f91f2fc2a8a0799f23f728a18aede8ad4fb7e0660236c88a19"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Telegram/Telegram.list",
+            "bytes": 1043,
+            "sha256": "60d6fd3f0182cefc013bc7671989e0b89896372fd559f8e43c148826f669ccc0"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/Telegram/Telegram.non-domain.list",
+            "bytes": 383,
+            "sha256": "32e8336fbae4a4b78eac9d9f722e51e7ef00e66feb4ccda3979825be4553d854"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "shadowrocket/Telegram/Telegram.non-domain.resolve.list",
+            "bytes": 273,
+            "sha256": "48a6d61b475e3372bd97d0f5e7aee8c9803f9b6f08bd72738707a91f223abb39"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "resolve",
+            "format": "list",
+            "path": "shadowrocket/Telegram/Telegram.resolve.list",
+            "bytes": 933,
+            "sha256": "a419e973b049b2b4accba9375528ed9a69d6c50527c460fbeb4265a156015b47"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "json",
+            "path": "sing-box/Telegram/Telegram.domain.json",
+            "bytes": 757,
+            "sha256": "039015b81c0461a5a1d2bcf57cbbec86ab125ef5e27efaad400f75de1ca9c392"
+          },
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "srs",
+            "path": "sing-box/Telegram/Telegram.domain.srs",
+            "bytes": 289,
+            "sha256": "1ca63192ddf847dede1425998a3fc1f8d6c2593cef71e45b88698ea0607a5150"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "json",
+            "path": "sing-box/Telegram/Telegram.ip.json",
+            "bytes": 350,
+            "sha256": "400118e87b52061d8404810db116e341e2b6e23adbec4d79d00abebb535ba5c2"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "srs",
+            "path": "sing-box/Telegram/Telegram.ip.srs",
+            "bytes": 131,
+            "sha256": "993f8215867d16d53544c58254ead2b0dffb8b760ef692c6b77602f447a9d6f6"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Telegram/Telegram.json",
+            "bytes": 1071,
+            "sha256": "100b96882e5b50f1fe95a88a94c67b2a01ede242ef271b62daa6a6126d0b5335"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Telegram/Telegram.srs",
+            "bytes": 405,
+            "sha256": "f21f051f82933f7a30bf8e213d65ef60168b6293a57829f9448b975199114f77"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/Telegram/Telegram.domain.domainset",
+            "bytes": 334,
+            "sha256": "6ed64bb74592e2f91f2fc2a8a0799f23f728a18aede8ad4fb7e0660236c88a19"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Telegram/Telegram.list",
+            "bytes": 1043,
+            "sha256": "60d6fd3f0182cefc013bc7671989e0b89896372fd559f8e43c148826f669ccc0"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/Telegram/Telegram.non-domain.list",
+            "bytes": 383,
+            "sha256": "32e8336fbae4a4b78eac9d9f722e51e7ef00e66feb4ccda3979825be4553d854"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "surge/Telegram/Telegram.non-domain.resolve.list",
+            "bytes": 273,
+            "sha256": "48a6d61b475e3372bd97d0f5e7aee8c9803f9b6f08bd72738707a91f223abb39"
+          },
+          {
+            "client": "surge",
+            "variant": "resolve",
+            "format": "list",
+            "path": "surge/Telegram/Telegram.resolve.list",
+            "bytes": 933,
+            "sha256": "a419e973b049b2b4accba9375528ed9a69d6c50527c460fbeb4265a156015b47"
+          }
+        ]
+      }
+    },
+    {
+      "name": "TikTok",
+      "rel_out_dir": "TikTok",
+      "source_file": "TikTok/TikTok.list",
+      "input_counts": {
+        "domain_exact": 3,
+        "domain_suffix": 26,
+        "domain_keyword": 2,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 31
+      },
+      "output_counts": {
+        "domain_exact": 3,
+        "domain_suffix": 26,
+        "domain_keyword": 2,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 31
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/TikTok/TikTok.domain.domainset",
+            "bytes": 477,
+            "sha256": "b0e31ff6f46c63407a485ef451034b12115f4c078ef884d91ab011019a6f497b"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/TikTok/TikTok.list",
+            "bytes": 884,
+            "sha256": "3375f550be7551a6cac8d1b65ac7bbde477a042f47fae35e5976d0f47f854756"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/TikTok/TikTok.non-domain.list",
+            "bytes": 48,
+            "sha256": "b3979598ecf57c9ecd1df465283f46202a23040eeb4d167f0c9c07df2836138f"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/TikTok/TikTok.json",
+            "bytes": 951,
+            "sha256": "f42d3779109db0a76568e430a09b522e54e0d7386cb3a8d2395ddcc476006da4"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/TikTok/TikTok.srs",
+            "bytes": 374,
+            "sha256": "372689962420bfee659a9ab19d43ef07b4eef3777272152ed5851a5cf2b239a6"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/TikTok/TikTok.domain.domainset",
+            "bytes": 477,
+            "sha256": "b0e31ff6f46c63407a485ef451034b12115f4c078ef884d91ab011019a6f497b"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/TikTok/TikTok.list",
+            "bytes": 884,
+            "sha256": "3375f550be7551a6cac8d1b65ac7bbde477a042f47fae35e5976d0f47f854756"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/TikTok/TikTok.non-domain.list",
+            "bytes": 48,
+            "sha256": "b3979598ecf57c9ecd1df465283f46202a23040eeb4d167f0c9c07df2836138f"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Twitch",
+      "rel_out_dir": "Twitch",
+      "source_file": "Twitch/Twitch.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 8,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 11,
+        "ipv6_cidr": 1,
+        "total": 21
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 8,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 11,
+        "ipv6_cidr": 1,
+        "total": 21
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/Twitch/Twitch.domain.domainset",
+            "bytes": 120,
+            "sha256": "24faf56911793774bc1edcd6b446b9a4683a6924a8f638ab07142aee7d623cff"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Twitch/Twitch.list",
+            "bytes": 660,
+            "sha256": "6f5c8fe2f739b9daa0399cce4ddc9cea8f8846e8365044aae2b87f092cc373a2"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/Twitch/Twitch.non-domain.list",
+            "bytes": 436,
+            "sha256": "da32891df64c9d41b965309afb95a4db8b0ff822742884799dd346d825c9b3e5"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "shadowrocket/Twitch/Twitch.non-domain.resolve.list",
+            "bytes": 304,
+            "sha256": "6a3717696937e87b93db6fa27f354f7e7b0a6e599bda5a3c6ee46ef39fdc4a3a"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "resolve",
+            "format": "list",
+            "path": "shadowrocket/Twitch/Twitch.resolve.list",
+            "bytes": 528,
+            "sha256": "43cceb35484cae02f5bbcdf336a85eda11a360176711053d09207cc46873f7ee"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "json",
+            "path": "sing-box/Twitch/Twitch.domain.json",
+            "bytes": 332,
+            "sha256": "06420097cc69c7618af1795145a8c23acf289024c74e5e899e24369b33cbf0ae"
+          },
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "srs",
+            "path": "sing-box/Twitch/Twitch.domain.srs",
+            "bytes": 134,
+            "sha256": "007880f87154c8ed12e9355aa6eccd4a572e0a4c54f75ac73ddef2ce119b3a3a"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "json",
+            "path": "sing-box/Twitch/Twitch.ip.json",
+            "bytes": 393,
+            "sha256": "7ecd249b93dd7c515849189168b920fe763a8d16a4cc8eb65c7297ab225f24b8"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "srs",
+            "path": "sing-box/Twitch/Twitch.ip.srs",
+            "bytes": 131,
+            "sha256": "6d1d9cb31bfffe5a6d7360b5719cff2aa451e0cdd0a8a3d1f7f2f5deebe0a8cc"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Twitch/Twitch.json",
+            "bytes": 689,
+            "sha256": "68a4460012fd9c9ea11606995d69605a917ea8d2dd8fc852b8a3f190611d4de0"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Twitch/Twitch.srs",
+            "bytes": 250,
+            "sha256": "07c21e64a799cf4d565670bd71f3c5e58291d4ddf8aeddd6109442d77514de05"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/Twitch/Twitch.domain.domainset",
+            "bytes": 120,
+            "sha256": "24faf56911793774bc1edcd6b446b9a4683a6924a8f638ab07142aee7d623cff"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Twitch/Twitch.list",
+            "bytes": 660,
+            "sha256": "6f5c8fe2f739b9daa0399cce4ddc9cea8f8846e8365044aae2b87f092cc373a2"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/Twitch/Twitch.non-domain.list",
+            "bytes": 436,
+            "sha256": "da32891df64c9d41b965309afb95a4db8b0ff822742884799dd346d825c9b3e5"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "surge/Twitch/Twitch.non-domain.resolve.list",
+            "bytes": 304,
+            "sha256": "6a3717696937e87b93db6fa27f354f7e7b0a6e599bda5a3c6ee46ef39fdc4a3a"
+          },
+          {
+            "client": "surge",
+            "variant": "resolve",
+            "format": "list",
+            "path": "surge/Twitch/Twitch.resolve.list",
+            "bytes": 528,
+            "sha256": "43cceb35484cae02f5bbcdf336a85eda11a360176711053d09207cc46873f7ee"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Twitter",
+      "rel_out_dir": "Twitter",
+      "source_file": "Twitter/Twitter.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 29,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 6,
+        "ipv6_cidr": 0,
+        "total": 36
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 29,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 6,
+        "ipv6_cidr": 0,
+        "total": 36
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/Twitter/Twitter.domain.domainset",
+            "bytes": 388,
+            "sha256": "b64f770bf53f66fc8bc18042e0f4b65f2cf5c15fc080e28125c692f0d2541168"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Twitter/Twitter.list",
+            "bytes": 999,
+            "sha256": "74d5b4f51465463f7d48671fa69816cce5b99f55e25762b75ef1ff6157cbe8b7"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/Twitter/Twitter.non-domain.list",
+            "bytes": 234,
+            "sha256": "9122c4f6dddff67ba14c637c2dc4a99fc43f0313c9dc8e7baf86f012776b830c"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "shadowrocket/Twitter/Twitter.non-domain.resolve.list",
+            "bytes": 168,
+            "sha256": "dd09164e455827f864332ae5c5f6b4fc98067d331ae54b4fbc98838adf50d56c"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "resolve",
+            "format": "list",
+            "path": "shadowrocket/Twitter/Twitter.resolve.list",
+            "bytes": 933,
+            "sha256": "a72845250fbfd4b436f89d265c6123aee55b05ba266cf400ea3b2ac45d48625b"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "json",
+            "path": "sing-box/Twitter/Twitter.domain.json",
+            "bytes": 812,
+            "sha256": "54294021be067b0373fb6c7f3bcec8d31277b5f82c51eece8a0cb9d2bf4f8bbf"
+          },
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "srs",
+            "path": "sing-box/Twitter/Twitter.domain.srs",
+            "bytes": 320,
+            "sha256": "281640c49da8156cfeee0b1ed999ed680ed9e70ad0ef92055d67848d3972d1e4"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "json",
+            "path": "sing-box/Twitter/Twitter.ip.json",
+            "bytes": 238,
+            "sha256": "7ce47f6fd9375a585dac5846172d6a5bc34667be0aca5dc90bba3cc48e69ade9"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "srs",
+            "path": "sing-box/Twitter/Twitter.ip.srs",
+            "bytes": 89,
+            "sha256": "6b20df656c7487b78d13ec24473312755e47f7775f685e2a4bc4f9979464c70e"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Twitter/Twitter.json",
+            "bytes": 1014,
+            "sha256": "8cbfa9c84cc75d2f1cc606e577f031a9dacfa420033b1be9e492be4ea685462d"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Twitter/Twitter.srs",
+            "bytes": 400,
+            "sha256": "a72d479896cfa1164ab24a56d140466ad7c868333d643e56b92efd66c209af82"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/Twitter/Twitter.domain.domainset",
+            "bytes": 388,
+            "sha256": "b64f770bf53f66fc8bc18042e0f4b65f2cf5c15fc080e28125c692f0d2541168"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Twitter/Twitter.list",
+            "bytes": 999,
+            "sha256": "74d5b4f51465463f7d48671fa69816cce5b99f55e25762b75ef1ff6157cbe8b7"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/Twitter/Twitter.non-domain.list",
+            "bytes": 234,
+            "sha256": "9122c4f6dddff67ba14c637c2dc4a99fc43f0313c9dc8e7baf86f012776b830c"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "surge/Twitter/Twitter.non-domain.resolve.list",
+            "bytes": 168,
+            "sha256": "dd09164e455827f864332ae5c5f6b4fc98067d331ae54b4fbc98838adf50d56c"
+          },
+          {
+            "client": "surge",
+            "variant": "resolve",
+            "format": "list",
+            "path": "surge/Twitter/Twitter.resolve.list",
+            "bytes": 933,
+            "sha256": "a72845250fbfd4b436f89d265c6123aee55b05ba266cf400ea3b2ac45d48625b"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Vercel",
+      "rel_out_dir": "Vercel",
+      "source_file": "Vercel/Vercel.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 34,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 34
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 34,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 34
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Vercel/Vercel.domainset",
+            "bytes": 453,
+            "sha256": "0cf07285f481a60a579bb18a9eb74c0e57a1f942d1d23838d3430f9c993f1b3e"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Vercel/Vercel.list",
+            "bytes": 895,
+            "sha256": "568e5860478bc43bb4891dba601b5d826c5636f23c2b699db4a2880d137fcbf5"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Vercel/Vercel.json",
+            "bytes": 874,
+            "sha256": "ca7d4bbdf5fc898a2d5c5cfbc93e681cc2ae2f6467dddd9316078a0717b47169"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Vercel/Vercel.srs",
+            "bytes": 375,
+            "sha256": "a99d55631725dbdcce4fdf06fa834649fbe9db71608a8060a789e84902320761"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Vercel/Vercel.domainset",
+            "bytes": 453,
+            "sha256": "0cf07285f481a60a579bb18a9eb74c0e57a1f942d1d23838d3430f9c993f1b3e"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Vercel/Vercel.list",
+            "bytes": 895,
+            "sha256": "568e5860478bc43bb4891dba601b5d826c5636f23c2b699db4a2880d137fcbf5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "WhatsApp",
+      "rel_out_dir": "WhatsApp",
+      "source_file": "WhatsApp/WhatsApp.list",
+      "input_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 4,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 8,
+        "ipv6_cidr": 0,
+        "total": 13
+      },
+      "output_counts": {
+        "domain_exact": 0,
+        "domain_suffix": 4,
+        "domain_keyword": 1,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 8,
+        "ipv6_cidr": 0,
+        "total": 13
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "shadowrocket/WhatsApp/WhatsApp.domain.domainset",
+            "bytes": 49,
+            "sha256": "92f2a331065bc7ec899f733b2573bae938ab5da8388e5bf051e80fb35b94ebf2"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/WhatsApp/WhatsApp.list",
+            "bytes": 417,
+            "sha256": "428b6e39afa664e30a56aff6668ce9edf779898dc39f86216fe0e8cdd569094a"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "shadowrocket/WhatsApp/WhatsApp.non-domain.list",
+            "bytes": 316,
+            "sha256": "297b37e857bb0b285133d3775c8bb74e9b9d05e5162259b289dbaa3caf25f359"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "shadowrocket/WhatsApp/WhatsApp.non-domain.resolve.list",
+            "bytes": 228,
+            "sha256": "7434c615443af9c1cbfcde88e64219af5673be9dff38d3cebbe974038d7a5b13"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "resolve",
+            "format": "list",
+            "path": "shadowrocket/WhatsApp/WhatsApp.resolve.list",
+            "bytes": 329,
+            "sha256": "988e018627960330c286f7f9a9a95399a53331f361abbc8322383f819c2f0765"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "json",
+            "path": "sing-box/WhatsApp/WhatsApp.domain.json",
+            "bytes": 224,
+            "sha256": "ad36cfe6c554e151a9ce27495016bb9286827207ef2bc14f3b27457a110d8631"
+          },
+          {
+            "client": "sing-box",
+            "variant": "domain",
+            "format": "srs",
+            "path": "sing-box/WhatsApp/WhatsApp.domain.srs",
+            "bytes": 100,
+            "sha256": "602fe9a159f460f31f375f607dde768505b9a3eb7dca54598e05e5e0520b5c6c"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "json",
+            "path": "sing-box/WhatsApp/WhatsApp.ip.json",
+            "bytes": 303,
+            "sha256": "9ad3762dc69b547b0fff9876cd81f2c153722b752b55bb523cd79d14682db5e8"
+          },
+          {
+            "client": "sing-box",
+            "variant": "ip",
+            "format": "srs",
+            "path": "sing-box/WhatsApp/WhatsApp.ip.srs",
+            "bytes": 90,
+            "sha256": "8afc208659a8374ea1b4018b39eedb2c0ee7d96eee6ead35b74e76ad171e09c8"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/WhatsApp/WhatsApp.json",
+            "bytes": 491,
+            "sha256": "04a3973b1aa5b358990b7b3dab8d9441b85ddb9f213e8ab01a7053ae717ab415"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/WhatsApp/WhatsApp.srs",
+            "bytes": 176,
+            "sha256": "78e9ab64bab324b4d21486bbc4d9e03edd599da293b7ac47741207d470735f5c"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domain",
+            "format": "domainset",
+            "path": "surge/WhatsApp/WhatsApp.domain.domainset",
+            "bytes": 49,
+            "sha256": "92f2a331065bc7ec899f733b2573bae938ab5da8388e5bf051e80fb35b94ebf2"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/WhatsApp/WhatsApp.list",
+            "bytes": 417,
+            "sha256": "428b6e39afa664e30a56aff6668ce9edf779898dc39f86216fe0e8cdd569094a"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain",
+            "format": "list",
+            "path": "surge/WhatsApp/WhatsApp.non-domain.list",
+            "bytes": 316,
+            "sha256": "297b37e857bb0b285133d3775c8bb74e9b9d05e5162259b289dbaa3caf25f359"
+          },
+          {
+            "client": "surge",
+            "variant": "non-domain-resolve",
+            "format": "list",
+            "path": "surge/WhatsApp/WhatsApp.non-domain.resolve.list",
+            "bytes": 228,
+            "sha256": "7434c615443af9c1cbfcde88e64219af5673be9dff38d3cebbe974038d7a5b13"
+          },
+          {
+            "client": "surge",
+            "variant": "resolve",
+            "format": "list",
+            "path": "surge/WhatsApp/WhatsApp.resolve.list",
+            "bytes": 329,
+            "sha256": "988e018627960330c286f7f9a9a95399a53331f361abbc8322383f819c2f0765"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Xbox",
+      "rel_out_dir": "Xbox",
+      "source_file": "Xbox/Xbox.list",
+      "input_counts": {
+        "domain_exact": 4,
+        "domain_suffix": 43,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 47
+      },
+      "output_counts": {
+        "domain_exact": 4,
+        "domain_suffix": 43,
+        "domain_keyword": 0,
+        "domain_wildcard": 0,
+        "ipv4_cidr": 0,
+        "ipv6_cidr": 0,
+        "total": 47
+      },
+      "pruned_domains": 0,
+      "collapsed_ips": 0,
+      "duplicates": 0,
+      "artifacts": {
+        "shadowrocket": [
+          {
+            "client": "shadowrocket",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "shadowrocket/Xbox/Xbox.domainset",
+            "bytes": 774,
+            "sha256": "16c719cb6a32db7d25bc5ff801e4578961de9b1c5b0b8a4d2a14c4f58fed0a09"
+          },
+          {
+            "client": "shadowrocket",
+            "variant": "full",
+            "format": "list",
+            "path": "shadowrocket/Xbox/Xbox.list",
+            "bytes": 1361,
+            "sha256": "67e67a65872162e99e8a8f533316d8d9aac82676d42b8bdf26de64c7d9b02bf4"
+          }
+        ],
+        "sing-box": [
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "json",
+            "path": "sing-box/Xbox/Xbox.json",
+            "bytes": 1355,
+            "sha256": "3c57603e6cc1b78324f1436de0e751aae9be1ce25de9a6738c89c92940a77849"
+          },
+          {
+            "client": "sing-box",
+            "variant": "full",
+            "format": "srs",
+            "path": "sing-box/Xbox/Xbox.srs",
+            "bytes": 532,
+            "sha256": "58466d9768329c5c916c34154c979b706e150fb61df625bb42a0b0c537ec5215"
+          }
+        ],
+        "surge": [
+          {
+            "client": "surge",
+            "variant": "domainset",
+            "format": "domainset",
+            "path": "surge/Xbox/Xbox.domainset",
+            "bytes": 774,
+            "sha256": "16c719cb6a32db7d25bc5ff801e4578961de9b1c5b0b8a4d2a14c4f58fed0a09"
+          },
+          {
+            "client": "surge",
+            "variant": "full",
+            "format": "list",
+            "path": "surge/Xbox/Xbox.list",
+            "bytes": 1361,
+            "sha256": "67e67a65872162e99e8a8f533316d8d9aac82676d42b8bdf26de64c7d9b02bf4"
+          }
+        ]
+      }
+    }
+  ]
+}

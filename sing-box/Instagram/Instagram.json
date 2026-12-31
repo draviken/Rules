@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "cdninstagram.com",
+        "ig.me",
+        "igcdn.com",
+        "igsonar.com",
+        "igtv.com",
+        "instagr.am",
+        "instagram.com"
+      ],
+      "domain_keyword": [
+        "instagram"
+      ]
+    }
+  ]
+}

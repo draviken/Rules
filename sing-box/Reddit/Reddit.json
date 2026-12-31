@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "redd.it",
+        "reddit.com",
+        "redditmail.com",
+        "redditmedia.com",
+        "redditstatic.com",
+        "reddituploads.com"
+      ]
+    }
+  ]
+}
